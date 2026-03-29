@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Abpneet singh 👋
 
-<!--
-**abpneet25bai11415-lab/abpneet25bai11415-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student | CSE AIML | VIT bhopal 
+📅 Year: 1st Year  
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I am a passionate student currently exploring the field of technology and digital skills. I aim to build strong fundamentals in programming and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💡 What I Want to Learn
+- Programming (Python, C++)
+- Web Development
+- Artificial Intelligence & Machine Learning
+
+
+---
+⭐ This is my digital portfolio for learning and growth.
